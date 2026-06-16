@@ -83,7 +83,7 @@ eventplanner/
    ```env
    MONGO_URI=mongodb://localhost:27017/eventplanner
    PORT=5001
-   JWT_SECRET=supersecretkey123
+   JWT_SECRET=your_jwt_secret_here
    ```
 4. Start the backend server:
    ```bash
