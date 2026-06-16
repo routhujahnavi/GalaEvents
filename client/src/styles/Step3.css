@@ -1,0 +1,96 @@
+.step3-container {
+  background-color: #fffaf5;
+  padding: 40px;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 60px auto;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.step3-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2e1f0f;
+  margin-bottom: 40px;
+}
+
+.date-picker-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.date-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 14px;
+  transition: border 0.3s;
+  min-width: 250px;
+}
+
+.date-input-wrapper:hover {
+  border-color: #c88f4a;
+  background-color: #fef8f1;
+}
+
+.date-input-wrapper img {
+  width: 20px;
+  margin-right: 10px;
+  opacity: 0.7;
+}
+
+.date-input {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: #3a2e20;
+  outline: none;
+  width: 100%;
+}
+
+.step3-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.back-btn,
+.next-btn {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.back-btn {
+  background-color: #f5f2ee;
+  color: #3a2e20;
+  font-weight: 500;
+}
+
+.back-btn:hover {
+  background-color: #e0d8cf;
+}
+
+.next-btn {
+  background-color: #e7c29c;
+  color: #fff;
+  font-weight: 600;
+}
+
+.next-btn:disabled {
+  background-color: #f0e0d0;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+.next-btn:not(:disabled):hover {
+  background-color: #dba86e;
+}

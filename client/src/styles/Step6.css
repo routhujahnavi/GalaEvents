@@ -1,0 +1,104 @@
+.step6-container {
+    padding: 40px 20px;
+    background-color: #fdf5ef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .step6-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #2d1b0e;
+  }
+  
+  .summary-card {
+    width: 100%;
+    max-width: 800px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+  }
+  
+  .summary-section {
+    background-color: #f8eee4;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+  }
+  
+  .label {
+    font-weight: 500;
+    color: #7c6a55;
+  }
+  
+  .value {
+    font-weight: bold;
+    margin-top: 5px;
+  }
+  
+  .pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .pill {
+    background-color: white;
+    border: 1px solid #c9b094;
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 14px;
+    color: #5a3f28;
+  }
+  
+  .total-cost {
+    font-size: 22px;
+    font-weight: bold;
+    color: #b2784a;
+    margin-bottom: 5px;
+  }
+  
+  .note {
+    font-size: 14px;
+    color: #7c6a55;
+  }
+  
+  .next-steps {
+    background-color: #fcefcf;
+  }
+  
+  .step6-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+  }
+  
+  .back-btn,
+  .next-btn {
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+  }
+  
+  .back-btn {
+    background-color: #fff;
+    color: #7c6a55;
+    border: 1px solid #c9b094;
+  }
+  
+  .next-btn {
+    background-color: #c9a27d;
+    color: white;
+  }
+  

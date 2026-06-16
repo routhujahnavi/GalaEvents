@@ -1,0 +1,72 @@
+.step-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .vendor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .vendor-card {
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #fff;
+  }
+  
+  .vendor-card.selected {
+    border-color: #c49a6c;
+    background-color: #fef8f3;
+  }
+  
+  .vendor-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .vendor-info h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  .vendor-info p {
+    margin: 0.25rem 0;
+    color: #555;
+  }
+  
+  .navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+  }
+  
+  .back-button,
+  .next-button {
+    padding: 0.75rem 1.5rem;
+    font-size: 16px;
+    border: none;
+    background-color: #c49a6c;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .back-button:hover,
+  .next-button:hover {
+    background-color: #a97f52;
+  }
+  

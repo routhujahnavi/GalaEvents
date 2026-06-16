@@ -1,0 +1,39 @@
+.feedback-section {
+    padding: 4rem 2rem;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .feedback-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .feedback-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    max-width: 300px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+  }
+  
+  .feedback-card:hover {
+    transform: translateY(-6px);
+  }
+  
+  .feedback-card p {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .feedback-card h4 {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #222;
+  }
+  

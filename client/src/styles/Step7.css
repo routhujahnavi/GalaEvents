@@ -1,0 +1,91 @@
+.step7-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+  }
+  
+  .summary-box {
+    background-color: #fdf1e4;
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .summary-box h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+  }
+  
+  .summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  
+  .addons-list {
+    margin-left: 10px;
+  }
+  
+  .addon-line {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+  }
+  
+  .summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #d4975d;
+    margin-top: 10px;
+  }
+  
+  .form-fields label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 500;
+  }
+  
+  .form-fields input,
+  .form-fields select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .step7-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .back-btn,
+  .pay-btn {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .back-btn {
+    background-color: #f3eae1;
+    color: #333;
+  }
+  
+  .pay-btn {
+    background-color: #d4975d;
+    color: white;
+    transition: background 0.3s ease;
+  }
+  
+  .pay-btn:hover {
+    background-color: #bb7f47;
+  }
+  

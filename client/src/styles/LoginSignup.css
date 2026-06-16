@@ -1,0 +1,278 @@
+.auth-container {
+    background-color: #f4ede4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+  }
+  
+  .auth-box {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+  }
+  
+  .auth-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 24px;
+  }
+  
+  .brand {
+    font-weight: bold;
+    color: #000;
+  }
+  
+  .tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .tabs button {
+    padding: 10px 30px;
+    border: none;
+    background-color: #f6f0ea;
+    color: #333;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s ease;
+  }
+  
+  .tabs .active {
+    background-color: #fff;
+    border-bottom: 2px solid #c89b72;
+    color: #000;
+  }
+  
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .auth-form input {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+  
+  .forgot-password {
+    text-align: right;
+    font-size: 12px;
+  }
+  
+  .forgot-password a {
+    color: #c89b72;
+    text-decoration: none;
+  }
+  
+  .submit-btn {
+    background-color: #c89b72;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  .divider {
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  
+  .google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  
+  .google-btn img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .back-home {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+  }
+  
+  .back-home a {
+    color: #c89b72;
+    text-decoration: none;
+  }
+  .error-msg {
+    color: red;
+    font-size: 13px;
+    margin-top: -10px;
+    text-align: left;
+    padding-left: 5px;
+  }
+
+  /* Google Simulation Modal Styles */
+  .google-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    backdrop-filter: blur(4px);
+  }
+
+  .google-modal {
+    background: #ffffff;
+    width: 380px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 30px;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .google-modal-header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+
+  .google-modal-logo {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 8px;
+  }
+
+  .google-modal-header h3 {
+    margin: 5px 0 0;
+    font-size: 18px;
+    font-weight: 500;
+    color: #202124;
+  }
+
+  .google-modal-header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #5f6368;
+  }
+
+  .google-accounts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .google-account-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+  }
+
+  .google-account-item:hover {
+    background-color: #f8f9fa;
+    border-color: #c89b72;
+  }
+
+  .google-avatar-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #4285f4;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .google-avatar-icon.bg-guest {
+    background-color: #34a853;
+  }
+
+  .google-account-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .google-account-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #3c4043;
+  }
+
+  .google-account-email {
+    font-size: 12px;
+    color: #5f6368;
+  }
+
+  .google-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+  }
+
+  .google-cancel-btn {
+    border: none;
+    background: transparent;
+    color: #1a73e8;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+  }
+
+  .google-cancel-btn:hover {
+    background-color: #f4f8ff;
+  }
+
+  .google-modal-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    gap: 15px;
+  }
+
+  .google-spinner {
+    width: 32px;
+    height: 32px;
+    border: 3px solid #dadce0;
+    border-top: 3px solid #4285f4;
+    border-radius: 50%;
+    animation: google-spin 1s linear infinite;
+  }
+
+  @keyframes google-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  

@@ -1,0 +1,121 @@
+.step5-container {
+    padding: 2rem;
+    background-color: #fdf7f1;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .package-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .package-card {
+    flex: 1;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .package-card:hover,
+  .package-card.selected {
+    border-color: #c68c53;
+    box-shadow: 0 0 12px rgba(198, 140, 83, 0.3);
+  }
+  
+  .package-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .package-card .price {
+    font-size: 1.4rem;
+    color: #c68c53;
+    font-weight: 600;
+  }
+  
+  .package-card .desc {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0.5rem 0 1rem;
+  }
+  
+  .package-card ul {
+    padding-left: 1.2rem;
+  }
+  
+  .addons-title {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  
+  .addons-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+  
+  .addon-card {
+    background-color: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+  }
+  
+  .addon-card.selected,
+  .addon-card:hover {
+    border-color: #c68c53;
+    box-shadow: 0 0 10px rgba(198, 140, 83, 0.2);
+  }
+  
+  .addon-details h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+  
+  .addon-details p {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: #666;
+  }
+  
+  .addon-price {
+    font-weight: bold;
+    color: #c68c53;
+  }
+  
+  .step-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+  }
+  
+  .back-btn,
+  .next-btn {
+    background-color: #c68c53;
+    border: none;
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .back-btn:hover,
+  .next-btn:hover {
+    background-color: #a8723c;
+  }
+  

@@ -1,0 +1,27 @@
+.about-home {
+    background: #fdf6f9;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  
+  .about-home h2 {
+    font-size: 2rem;
+    color: #d3a264;
+    margin-bottom: 1rem;
+  }
+  
+  .about-home p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #555;
+  }
+  
+  .learn-more {
+    display: inline-block;
+    margin-top: 1rem;
+    text-decoration: none;
+    color: #d3a264;
+    font-weight: bold;
+  }
+  
